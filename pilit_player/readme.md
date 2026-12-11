@@ -14,6 +14,25 @@ sudo apt install mosquitto mosquitto-clients
 
 Doing so will add the mosquitto broker service to your system so that it is running automatically for you. It will also install the tools you need to send MQTT messages from the command line (to test your nodes).
 
+You will need to configure the broker to accept anonymous connections. (PiLit Player doesn't support password protected connections.) To do so, edit `/etc/mosquitto/mosquitto.conf` to add these lines:
+
+```shell
+listener 1883
+allow_anonymous true
+```
+
+Then restart your computer (or Google how to restart the mosquitto broker without rebooting). You can test the broker by opening two terminals on your Raspberry Pi.
+
+```shell
+# In terminal 1 enter (substituting your server's address for the IP shown here)
+mosquitto_sub -h 192.168.0.100 -t test
+
+# In terminal 2 enter (substituting your server's address for the IP shown here)
+mosquitto_pub -h 192.168.0.100 -m "test message" -t test
+
+# If you look in terminal 1, you should see the message you sent
+```
+
 You will also need to install the Python MQTT library used by pilit_player.
 
 ```

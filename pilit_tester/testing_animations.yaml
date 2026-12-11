@@ -99,6 +99,18 @@ nodes:
         text: green:bounce
       - name: Solid Blue
         text: blue:solid_color
+  - name: Spiral tree 2
+    mqtt_name: "spiral2"
+    type: "PixelNode"
+    animations:
+      - name: "Turn Off"
+        text: black:solid_color
+      - name: Rainbow
+        text: red:rainbow
+      - name: Bounce
+        text: green:bounce
+      - name: Solid Blue
+        text: blue:solid_color
   - name: Pixel tree 1
     mqtt_name: "tree1"
     type: "PixelNode"
@@ -217,5 +229,11 @@ nodes:
     animations:
       - name: "Turn On"
         text: "on"
+      - name: "Turn Off"
+        text: "off"
+  - name: All Off
+    mqtt_name: "all"
+    type: "OnOffNode"
+    animations:
       - name: "Turn Off"
         text: "off"
