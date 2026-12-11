@@ -195,16 +195,11 @@ def get_longest_animation_sequence(channels_list):
 
 
 def run_show(show):
-    most_animations_count, most_animations_index = get_longest_animation_sequence(
-        show["channels"]
-    )
-    last_animation_in_longest_sequence = show["channels"][most_animations_index][
-        most_animations_count - 1
-    ]
-    longest_animation_duration = last_animation_in_longest_sequence[2]
     mqtt_names = [channel[0][0] for channel in show["channels"]]
     animation_indexes = [0] * len(show["channels"])
-    duration_counter = 0
+    next_send_times = [0.0] * len(show["channels"])
+    duration_counter = 0.0
+    show_started = False
     global times_shutoff_cmd_sent
     while True:
         current_time = datetime.now()
@@ -213,38 +208,25 @@ def run_show(show):
         )
         if current_time > show_start_time and current_time < show_stop_time:
             times_shutoff_cmd_sent = 0
-            duration_counter += show_loop_interval  # 0.5 seconds
-            if duration_counter == show_loop_interval:
-                # This is the first time through, so run the first animation in all channels
+            duration_counter += show_loop_interval
+            if not show_started:
                 log("***** Starting Show *****")
-                for index, channel in enumerate(show["channels"]):
-                    current_animation_index = animation_indexes[index]
-                    mqtt_name, anim, sum_of_durations, this_duration = channel[
-                        current_animation_index
-                    ]
-                    send_command(mqtt_name, anim, sum_of_durations, this_duration)
-                    current_animation_index += 1
-                    if current_animation_index >= len(channel):
-                        current_animation_index = 0
-                    animation_indexes[index] = current_animation_index
-                continue
+                show_started = True
             for index, channel in enumerate(show["channels"]):
                 current_animation_index = animation_indexes[index]
                 mqtt_name, anim, sum_of_durations, this_duration = channel[
                     current_animation_index
                 ]
-                # print(mqtt_name, sum_of_durations, duration_counter, current_animation_index, len(channel))
-                if duration_counter >= sum_of_durations:
+                if duration_counter >= next_send_times[index]:
                     send_command(mqtt_name, anim, sum_of_durations, this_duration)
-                    current_animation_index += 1
-                    if current_animation_index >= len(channel):
-                        current_animation_index = 0
+                    next_send_times[index] += this_duration
+                    current_animation_index = (current_animation_index + 1) % len(channel)
                     animation_indexes[index] = current_animation_index
-            if duration_counter >= longest_animation_duration:
-                duration_counter = 0
         else:
+            show_started = False
             animation_indexes = [0] * len(show["channels"])
-            duration_counter = 0
+            next_send_times = [0.0] * len(show["channels"])
+            duration_counter = 0.0
             if times_shutoff_cmd_sent < 5:
                 times_shutoff_cmd_sent += 1
                 for mqtt_name in mqtt_names:

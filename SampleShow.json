@@ -1,0 +1,2068 @@
+{
+    "showName": "2026Christmas",
+    "version": 1,
+    "startTime": "16:30",
+    "stopTime": "12:30",
+    "channels": [
+        {
+            "channelIndex": 0,
+            "channelName": "Megatree",
+            "mqttName": "megatree",
+            "type": "MultiRelayNode",
+            "animations": [
+                {
+                    "animation": "on",
+                    "duration": 5,
+                    "nodeIndex": 0,
+                    "channelIndex": 0,
+                    "loopDelay": 200
+                },
+                {
+                    "animation": "march_two_opposite",
+                    "duration": 10,
+                    "loopDelay": 200,
+                    "nodeIndex": 1,
+                    "channelIndex": 0
+                },
+                {
+                    "animation": "march_two_opposite_inverted",
+                    "duration": 10,
+                    "loopDelay": 200,
+                    "nodeIndex": 2,
+                    "channelIndex": 0
+                },
+                {
+                    "animation": "off",
+                    "duration": 11,
+                    "loopDelay": 200,
+                    "nodeIndex": 3,
+                    "channelIndex": 0
+                },
+                {
+                    "animation": "on",
+                    "duration": 13,
+                    "loopDelay": 200,
+                    "nodeIndex": 4,
+                    "channelIndex": 0
+                },
+                {
+                    "animation": "march_single_inverted",
+                    "duration": 4,
+                    "loopDelay": 200,
+                    "nodeIndex": 5,
+                    "channelIndex": 0
+                },
+                {
+                    "animation": "march_two_opposite",
+                    "duration": 3,
+                    "loopDelay": 200,
+                    "nodeIndex": 6,
+                    "channelIndex": 0
+                },
+                {
+                    "animation": "alternate",
+                    "duration": 10,
+                    "loopDelay": 200,
+                    "nodeIndex": 7,
+                    "channelIndex": 0
+                },
+                {
+                    "animation": "on",
+                    "duration": 5,
+                    "loopDelay": 200,
+                    "nodeIndex": 8,
+                    "channelIndex": 0
+                },
+                {
+                    "animation": "march_single_inverted",
+                    "duration": 14,
+                    "loopDelay": 200,
+                    "nodeIndex": 9,
+                    "channelIndex": 0
+                },
+                {
+                    "animation": "march_single",
+                    "duration": 5,
+                    "loopDelay": 200,
+                    "nodeIndex": 10,
+                    "channelIndex": 0
+                },
+                {
+                    "animation": "march_two_opposite",
+                    "duration": 9,
+                    "loopDelay": 200,
+                    "nodeIndex": 11,
+                    "channelIndex": 0
+                },
+                {
+                    "animation": "march_two_opposite_inverted",
+                    "duration": 15,
+                    "loopDelay": 200,
+                    "nodeIndex": 12,
+                    "channelIndex": 0
+                },
+                {
+                    "animation": "march_four",
+                    "duration": 15,
+                    "loopDelay": 200,
+                    "nodeIndex": 13,
+                    "channelIndex": 0
+                },
+                {
+                    "animation": "on",
+                    "duration": 5,
+                    "loopDelay": 200,
+                    "nodeIndex": 14,
+                    "channelIndex": 0
+                },
+                {
+                    "animation": "off",
+                    "duration": 10,
+                    "loopDelay": 200,
+                    "nodeIndex": 15,
+                    "channelIndex": 0
+                },
+                {
+                    "animation": "alternate",
+                    "duration": 10,
+                    "loopDelay": 200,
+                    "nodeIndex": 16,
+                    "channelIndex": 0
+                },
+                {
+                    "animation": "march_single_inverted",
+                    "duration": 10,
+                    "loopDelay": 200,
+                    "nodeIndex": 17,
+                    "channelIndex": 0
+                },
+                {
+                    "animation": "march_two_opposite_inverted",
+                    "duration": 14,
+                    "loopDelay": 200,
+                    "nodeIndex": 18,
+                    "channelIndex": 0
+                },
+                {
+                    "animation": "on",
+                    "duration": 10,
+                    "loopDelay": 200,
+                    "nodeIndex": 19,
+                    "channelIndex": 0
+                },
+                {
+                    "animation": "march_single",
+                    "duration": 10,
+                    "loopDelay": 200,
+                    "nodeIndex": 20,
+                    "channelIndex": 0
+                },
+                {
+                    "animation": "march_single_inverted",
+                    "duration": 9,
+                    "loopDelay": 200,
+                    "nodeIndex": 21,
+                    "channelIndex": 0
+                },
+                {
+                    "animation": "march_four",
+                    "duration": 10,
+                    "loopDelay": 200,
+                    "nodeIndex": 22,
+                    "channelIndex": 0
+                },
+                {
+                    "animation": "march_four_inverted",
+                    "duration": 11,
+                    "loopDelay": 200,
+                    "nodeIndex": 23,
+                    "channelIndex": 0
+                },
+                {
+                    "animation": "on",
+                    "duration": 5,
+                    "loopDelay": 200,
+                    "nodeIndex": 24,
+                    "channelIndex": 0
+                }
+            ]
+        },
+        {
+            "channelIndex": 1,
+            "channelName": "Arch1",
+            "mqttName": "arch1",
+            "type": "PixelNode",
+            "animations": [
+                {
+                    "animation": "rainbow",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 25,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 0,
+                    "channelIndex": 1
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "black",
+                    "colorIndex": 0,
+                    "duration": 11,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 1,
+                    "channelIndex": 1
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "darkblue",
+                    "colorIndex": 27,
+                    "duration": 13,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 2,
+                    "channelIndex": 1
+                },
+                {
+                    "animation": "slinky",
+                    "color": "crimson",
+                    "colorIndex": 7,
+                    "duration": 7,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 3,
+                    "channelIndex": 1
+                },
+                {
+                    "animation": "rainbow_stripes",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 4,
+                    "channelIndex": 1
+                },
+                {
+                    "animation": "center_out",
+                    "color": "darkgreen",
+                    "colorIndex": 19,
+                    "duration": 5,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 5,
+                    "channelIndex": 1
+                },
+                {
+                    "animation": "bounce",
+                    "color": "darkblue",
+                    "colorIndex": 27,
+                    "duration": 14,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 6,
+                    "channelIndex": 1
+                },
+                {
+                    "animation": "ocean",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 14,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 7,
+                    "channelIndex": 1
+                },
+                {
+                    "animation": "stripes",
+                    "color": "red",
+                    "colorIndex": 6,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 8,
+                    "channelIndex": 1
+                },
+                {
+                    "animation": "stripes",
+                    "color": "gold",
+                    "colorIndex": 16,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 9,
+                    "channelIndex": 1
+                },
+                {
+                    "animation": "stripes",
+                    "color": "darkgreen",
+                    "colorIndex": 19,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 10,
+                    "channelIndex": 1
+                },
+                {
+                    "animation": "rainbow",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 5,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 11,
+                    "channelIndex": 1
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "black",
+                    "colorIndex": 0,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 12,
+                    "channelIndex": 1
+                },
+                {
+                    "animation": "slinky",
+                    "color": "darkblue",
+                    "colorIndex": 27,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 13,
+                    "channelIndex": 1
+                },
+                {
+                    "animation": "circle",
+                    "color": "red",
+                    "colorIndex": 6,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 14,
+                    "channelIndex": 1
+                },
+                {
+                    "animation": "edges_in",
+                    "color": "darkgreen",
+                    "colorIndex": 19,
+                    "duration": 14,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 15,
+                    "channelIndex": 1
+                },
+                {
+                    "animation": "rainbow",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 16,
+                    "channelIndex": 1
+                },
+                {
+                    "animation": "slinky",
+                    "color": "orangered",
+                    "colorIndex": 13,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 17,
+                    "channelIndex": 1
+                },
+                {
+                    "animation": "bounce_backwards",
+                    "color": "purple",
+                    "colorIndex": 30,
+                    "duration": 9,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 18,
+                    "channelIndex": 1
+                },
+                {
+                    "animation": "stripes_white",
+                    "color": "navy",
+                    "colorIndex": 28,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 19,
+                    "channelIndex": 1
+                },
+                {
+                    "animation": "ocean",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 11,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 20,
+                    "channelIndex": 1
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "red",
+                    "colorIndex": 6,
+                    "duration": 5,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 21,
+                    "channelIndex": 1
+                }
+            ]
+        },
+        {
+            "channelIndex": 2,
+            "channelName": "Arch2",
+            "mqttName": "arch2",
+            "type": "PixelNode",
+            "animations": [
+                {
+                    "animation": "rainbow",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 25,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 0,
+                    "channelIndex": 2
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "black",
+                    "colorIndex": 0,
+                    "duration": 11,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 1,
+                    "channelIndex": 2
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "darkblue",
+                    "colorIndex": 27,
+                    "duration": 13,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 2,
+                    "channelIndex": 2
+                },
+                {
+                    "animation": "slinky",
+                    "color": "darkgreen",
+                    "colorIndex": 19,
+                    "duration": 7,
+                    "loopDelay": 500,
+                    "holdTime": 100,
+                    "repeatable": true,
+                    "nodeIndex": 3,
+                    "channelIndex": 2
+                },
+                {
+                    "animation": "rainbow",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 4,
+                    "channelIndex": 2
+                },
+                {
+                    "animation": "edges_in",
+                    "color": "crimson",
+                    "colorIndex": 7,
+                    "duration": 5,
+                    "loopDelay": 500,
+                    "holdTime": 100,
+                    "repeatable": true,
+                    "nodeIndex": 5,
+                    "channelIndex": 2
+                },
+                {
+                    "animation": "bounce_backwards",
+                    "color": "darkblue",
+                    "colorIndex": 27,
+                    "duration": 14,
+                    "loopDelay": 500,
+                    "holdTime": 100,
+                    "repeatable": true,
+                    "nodeIndex": 6,
+                    "channelIndex": 2
+                },
+                {
+                    "animation": "ocean",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 14,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 7,
+                    "channelIndex": 2
+                },
+                {
+                    "animation": "stripes",
+                    "color": "darkgreen",
+                    "colorIndex": 19,
+                    "duration": 10,
+                    "loopDelay": 500,
+                    "holdTime": 100,
+                    "repeatable": true,
+                    "nodeIndex": 8,
+                    "channelIndex": 2
+                },
+                {
+                    "animation": "stripes",
+                    "color": "red",
+                    "colorIndex": 6,
+                    "duration": 10,
+                    "loopDelay": 500,
+                    "holdTime": 100,
+                    "repeatable": true,
+                    "nodeIndex": 9,
+                    "channelIndex": 2
+                },
+                {
+                    "animation": "stripes",
+                    "color": "gold",
+                    "colorIndex": 16,
+                    "duration": 10,
+                    "loopDelay": 500,
+                    "holdTime": 100,
+                    "repeatable": true,
+                    "nodeIndex": 10,
+                    "channelIndex": 2
+                },
+                {
+                    "animation": "rainbow",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 5,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 11,
+                    "channelIndex": 2
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "black",
+                    "colorIndex": 0,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 12,
+                    "channelIndex": 2
+                },
+                {
+                    "animation": "slinky",
+                    "color": "darkblue",
+                    "colorIndex": 27,
+                    "duration": 10,
+                    "loopDelay": 500,
+                    "holdTime": 100,
+                    "repeatable": true,
+                    "nodeIndex": 13,
+                    "channelIndex": 2
+                },
+                {
+                    "animation": "circle",
+                    "color": "red",
+                    "colorIndex": 6,
+                    "duration": 10,
+                    "loopDelay": 500,
+                    "holdTime": 100,
+                    "repeatable": true,
+                    "nodeIndex": 14,
+                    "channelIndex": 2
+                },
+                {
+                    "animation": "edges_in",
+                    "color": "darkgreen",
+                    "colorIndex": 19,
+                    "duration": 14,
+                    "loopDelay": 500,
+                    "holdTime": 100,
+                    "repeatable": true,
+                    "nodeIndex": 15,
+                    "channelIndex": 2
+                },
+                {
+                    "animation": "rainbow",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 16,
+                    "channelIndex": 2
+                },
+                {
+                    "animation": "bounce",
+                    "color": "gold",
+                    "colorIndex": 16,
+                    "duration": 10,
+                    "loopDelay": 500,
+                    "holdTime": 100,
+                    "repeatable": true,
+                    "nodeIndex": 17,
+                    "channelIndex": 2
+                },
+                {
+                    "animation": "slinky_backwards",
+                    "color": "darkorange",
+                    "colorIndex": 14,
+                    "duration": 9,
+                    "loopDelay": 500,
+                    "holdTime": 100,
+                    "repeatable": true,
+                    "nodeIndex": 18,
+                    "channelIndex": 2
+                },
+                {
+                    "animation": "stripes_white",
+                    "color": "darkgreen",
+                    "colorIndex": 19,
+                    "duration": 10,
+                    "loopDelay": 500,
+                    "holdTime": 100,
+                    "repeatable": true,
+                    "nodeIndex": 19,
+                    "channelIndex": 2
+                },
+                {
+                    "animation": "ocean",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 11,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 20,
+                    "channelIndex": 2
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "green",
+                    "colorIndex": 17,
+                    "duration": 5,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 21,
+                    "channelIndex": 2
+                }
+            ]
+        },
+        {
+            "channelIndex": 3,
+            "channelName": "DropIn",
+            "mqttName": "dropin",
+            "type": "OnOffNode",
+            "animations": [
+                {
+                    "animation": "on",
+                    "duration": 233,
+                    "nodeIndex": 2,
+                    "channelIndex": 3
+                }
+            ]
+        },
+        {
+            "channelIndex": 4,
+            "channelName": "Relay 1",
+            "mqttName": "relay1",
+            "type": "OnOffNode",
+            "animations": [
+                {
+                    "animation": "on",
+                    "duration": 233,
+                    "nodeIndex": 2,
+                    "channelIndex": 4
+                }
+            ]
+        },
+        {
+            "channelIndex": 5,
+            "channelName": "Relay 2",
+            "mqttName": "relay2",
+            "type": "OnOffNode",
+            "animations": [
+                {
+                    "animation": "on",
+                    "duration": 233,
+                    "nodeIndex": 2,
+                    "channelIndex": 5
+                }
+            ]
+        },
+        {
+            "channelIndex": 6,
+            "channelName": "Relay 3",
+            "mqttName": "relay3",
+            "type": "OnOffNode",
+            "animations": [
+                {
+                    "animation": "on",
+                    "duration": 233,
+                    "nodeIndex": 0,
+                    "channelIndex": 6
+                }
+            ]
+        },
+        {
+            "channelIndex": 7,
+            "channelName": "Relay 4",
+            "mqttName": "relay4",
+            "type": "OnOffNode",
+            "animations": [
+                {
+                    "animation": "on",
+                    "duration": 233,
+                    "nodeIndex": 2,
+                    "channelIndex": 7
+                }
+            ]
+        },
+        {
+            "channelIndex": 8,
+            "channelName": "Relay 5",
+            "mqttName": "relay5",
+            "type": "OnOffNode",
+            "animations": [
+                {
+                    "animation": "on",
+                    "duration": 233,
+                    "nodeIndex": 2,
+                    "channelIndex": 8
+                }
+            ]
+        },
+        {
+            "channelIndex": 9,
+            "channelName": "Relay 6",
+            "mqttName": "relay6",
+            "type": "OnOffNode",
+            "animations": [
+                {
+                    "animation": "on",
+                    "duration": 233,
+                    "nodeIndex": 0,
+                    "channelIndex": 9
+                }
+            ]
+        },
+        {
+            "channelIndex": 10,
+            "channelName": "Relay 8",
+            "mqttName": "relay8",
+            "type": "OnOffNode",
+            "animations": [
+                {
+                    "animation": "on",
+                    "duration": 233,
+                    "nodeIndex": 0,
+                    "channelIndex": 10
+                }
+            ]
+        },
+        {
+            "channelIndex": 11,
+            "channelName": "Globe",
+            "mqttName": "globe1",
+            "type": "PixelNode",
+            "animations": [
+                {
+                    "animation": "rainbow",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 25,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 0,
+                    "channelIndex": 11
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "black",
+                    "colorIndex": 0,
+                    "duration": 11,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 1,
+                    "channelIndex": 11
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "magenta",
+                    "colorIndex": 10,
+                    "duration": 13,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 2,
+                    "channelIndex": 11
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "darkgreen",
+                    "colorIndex": 19,
+                    "duration": 7,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 3,
+                    "channelIndex": 11
+                },
+                {
+                    "animation": "slinky",
+                    "color": "blue",
+                    "colorIndex": 23,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 4,
+                    "channelIndex": 11
+                },
+                {
+                    "animation": "slinky",
+                    "color": "crimson",
+                    "colorIndex": 7,
+                    "duration": 5,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 5,
+                    "channelIndex": 11
+                },
+                {
+                    "animation": "slinky",
+                    "color": "darkblue",
+                    "colorIndex": 27,
+                    "duration": 14,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 6,
+                    "channelIndex": 11
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "red",
+                    "colorIndex": 6,
+                    "duration": 14,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 7,
+                    "channelIndex": 11
+                },
+                {
+                    "animation": "rainbow_stripes",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 15,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 8,
+                    "channelIndex": 11
+                },
+                {
+                    "animation": "circle",
+                    "color": "darkgreen",
+                    "colorIndex": 19,
+                    "duration": 15,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 9,
+                    "channelIndex": 11
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "magenta",
+                    "colorIndex": 10,
+                    "duration": 5,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 10,
+                    "channelIndex": 11
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "black",
+                    "colorIndex": 0,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 11,
+                    "channelIndex": 11
+                },
+                {
+                    "animation": "slinky",
+                    "color": "darkblue",
+                    "colorIndex": 27,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 12,
+                    "channelIndex": 11
+                },
+                {
+                    "animation": "bounce",
+                    "color": "red",
+                    "colorIndex": 6,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 13,
+                    "channelIndex": 11
+                },
+                {
+                    "animation": "edges_in",
+                    "color": "darkgreen",
+                    "colorIndex": 19,
+                    "duration": 14,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 14,
+                    "channelIndex": 11
+                },
+                {
+                    "animation": "rainbow",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 15,
+                    "channelIndex": 11
+                },
+                {
+                    "animation": "slinky",
+                    "color": "blue",
+                    "colorIndex": 23,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 16,
+                    "channelIndex": 11
+                },
+                {
+                    "animation": "center_out",
+                    "color": "gold",
+                    "colorIndex": 16,
+                    "duration": 9,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 17,
+                    "channelIndex": 11
+                },
+                {
+                    "animation": "ocean",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 18,
+                    "channelIndex": 11
+                },
+                {
+                    "animation": "stripes_white",
+                    "color": "navy",
+                    "colorIndex": 28,
+                    "duration": 11,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 19,
+                    "channelIndex": 11
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "magenta",
+                    "colorIndex": 10,
+                    "duration": 5,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 20,
+                    "channelIndex": 11
+                }
+            ]
+        },
+        {
+            "channelIndex": 12,
+            "channelName": "Spiral1",
+            "mqttName": "spiral1",
+            "type": "PixelNode",
+            "animations": [
+                {
+                    "animation": "rainbow",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 25,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 0,
+                    "channelIndex": 12
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "purple",
+                    "colorIndex": 30,
+                    "duration": 11,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 1,
+                    "channelIndex": 12
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "magenta",
+                    "colorIndex": 10,
+                    "duration": 13,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 2,
+                    "channelIndex": 12
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "darkgreen",
+                    "colorIndex": 19,
+                    "duration": 7,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 3,
+                    "channelIndex": 12
+                },
+                {
+                    "animation": "slinky",
+                    "color": "blue",
+                    "colorIndex": 23,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 4,
+                    "channelIndex": 12
+                },
+                {
+                    "animation": "slinky",
+                    "color": "crimson",
+                    "colorIndex": 7,
+                    "duration": 5,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 5,
+                    "channelIndex": 12
+                },
+                {
+                    "animation": "slinky",
+                    "color": "darkblue",
+                    "colorIndex": 27,
+                    "duration": 14,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 6,
+                    "channelIndex": 12
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "red",
+                    "colorIndex": 6,
+                    "duration": 14,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 7,
+                    "channelIndex": 12
+                },
+                {
+                    "animation": "rainbow_stripes",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 15,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 8,
+                    "channelIndex": 12
+                },
+                {
+                    "animation": "circle",
+                    "color": "darkgreen",
+                    "colorIndex": 19,
+                    "duration": 15,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 9,
+                    "channelIndex": 12
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "magenta",
+                    "colorIndex": 10,
+                    "duration": 5,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 10,
+                    "channelIndex": 12
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "darkorange",
+                    "colorIndex": 14,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 11,
+                    "channelIndex": 12
+                },
+                {
+                    "animation": "slinky",
+                    "color": "darkblue",
+                    "colorIndex": 27,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 12,
+                    "channelIndex": 12
+                },
+                {
+                    "animation": "bounce",
+                    "color": "red",
+                    "colorIndex": 6,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 13,
+                    "channelIndex": 12
+                },
+                {
+                    "animation": "edges_in",
+                    "color": "darkgreen",
+                    "colorIndex": 19,
+                    "duration": 14,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 14,
+                    "channelIndex": 12
+                },
+                {
+                    "animation": "rainbow",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 15,
+                    "channelIndex": 12
+                },
+                {
+                    "animation": "slinky",
+                    "color": "blue",
+                    "colorIndex": 23,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 16,
+                    "channelIndex": 12
+                },
+                {
+                    "animation": "center_out",
+                    "color": "gold",
+                    "colorIndex": 16,
+                    "duration": 9,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 17,
+                    "channelIndex": 12
+                },
+                {
+                    "animation": "ocean",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 18,
+                    "channelIndex": 12
+                },
+                {
+                    "animation": "stripes_white",
+                    "color": "navy",
+                    "colorIndex": 28,
+                    "duration": 11,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 19,
+                    "channelIndex": 12
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "magenta",
+                    "colorIndex": 10,
+                    "duration": 5,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 20,
+                    "channelIndex": 12
+                }
+            ]
+        },
+        {
+            "channelIndex": 13,
+            "channelName": "Spiral2",
+            "mqttName": "spiral2",
+            "type": "PixelNode",
+            "animations": [
+                {
+                    "animation": "rainbow",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 25,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 0,
+                    "channelIndex": 13
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "purple",
+                    "colorIndex": 30,
+                    "duration": 11,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 1,
+                    "channelIndex": 13
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "magenta",
+                    "colorIndex": 10,
+                    "duration": 13,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 2,
+                    "channelIndex": 13
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "darkgreen",
+                    "colorIndex": 19,
+                    "duration": 7,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 3,
+                    "channelIndex": 13
+                },
+                {
+                    "animation": "slinky",
+                    "color": "blue",
+                    "colorIndex": 23,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 4,
+                    "channelIndex": 13
+                },
+                {
+                    "animation": "slinky",
+                    "color": "crimson",
+                    "colorIndex": 7,
+                    "duration": 5,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 5,
+                    "channelIndex": 13
+                },
+                {
+                    "animation": "slinky",
+                    "color": "darkblue",
+                    "colorIndex": 27,
+                    "duration": 14,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 6,
+                    "channelIndex": 13
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "red",
+                    "colorIndex": 6,
+                    "duration": 14,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 7,
+                    "channelIndex": 13
+                },
+                {
+                    "animation": "rainbow_stripes",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 15,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 8,
+                    "channelIndex": 13
+                },
+                {
+                    "animation": "circle",
+                    "color": "darkgreen",
+                    "colorIndex": 19,
+                    "duration": 15,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 9,
+                    "channelIndex": 13
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "magenta",
+                    "colorIndex": 10,
+                    "duration": 5,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 10,
+                    "channelIndex": 13
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "darkorange",
+                    "colorIndex": 14,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 11,
+                    "channelIndex": 13
+                },
+                {
+                    "animation": "slinky",
+                    "color": "darkblue",
+                    "colorIndex": 27,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 12,
+                    "channelIndex": 13
+                },
+                {
+                    "animation": "bounce",
+                    "color": "red",
+                    "colorIndex": 6,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 13,
+                    "channelIndex": 13
+                },
+                {
+                    "animation": "edges_in",
+                    "color": "darkgreen",
+                    "colorIndex": 19,
+                    "duration": 14,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 14,
+                    "channelIndex": 13
+                },
+                {
+                    "animation": "rainbow",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 15,
+                    "channelIndex": 13
+                },
+                {
+                    "animation": "slinky",
+                    "color": "blue",
+                    "colorIndex": 23,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 16,
+                    "channelIndex": 13
+                },
+                {
+                    "animation": "center_out",
+                    "color": "gold",
+                    "colorIndex": 16,
+                    "duration": 9,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 17,
+                    "channelIndex": 13
+                },
+                {
+                    "animation": "ocean",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 18,
+                    "channelIndex": 13
+                },
+                {
+                    "animation": "stripes_white",
+                    "color": "navy",
+                    "colorIndex": 28,
+                    "duration": 11,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 19,
+                    "channelIndex": 13
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "magenta",
+                    "colorIndex": 10,
+                    "duration": 5,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 20,
+                    "channelIndex": 13
+                }
+            ]
+        },
+        {
+            "channelIndex": 14,
+            "channelName": "Tree1",
+            "mqttName": "tree1",
+            "type": "PixelNode",
+            "animations": [
+                {
+                    "animation": "rainbow",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 25,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 0,
+                    "channelIndex": 14
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "purple",
+                    "colorIndex": 30,
+                    "duration": 11,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 1,
+                    "channelIndex": 14
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "magenta",
+                    "colorIndex": 10,
+                    "duration": 13,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 2,
+                    "channelIndex": 14
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "darkgreen",
+                    "colorIndex": 19,
+                    "duration": 7,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 3,
+                    "channelIndex": 14
+                },
+                {
+                    "animation": "slinky",
+                    "color": "blue",
+                    "colorIndex": 23,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 4,
+                    "channelIndex": 14
+                },
+                {
+                    "animation": "slinky",
+                    "color": "crimson",
+                    "colorIndex": 7,
+                    "duration": 5,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 5,
+                    "channelIndex": 14
+                },
+                {
+                    "animation": "slinky",
+                    "color": "darkblue",
+                    "colorIndex": 27,
+                    "duration": 14,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 6,
+                    "channelIndex": 14
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "red",
+                    "colorIndex": 6,
+                    "duration": 14,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 7,
+                    "channelIndex": 14
+                },
+                {
+                    "animation": "rainbow_stripes",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 15,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 8,
+                    "channelIndex": 14
+                },
+                {
+                    "animation": "circle",
+                    "color": "darkgreen",
+                    "colorIndex": 19,
+                    "duration": 15,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 9,
+                    "channelIndex": 14
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "magenta",
+                    "colorIndex": 10,
+                    "duration": 5,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 10,
+                    "channelIndex": 14
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "darkorange",
+                    "colorIndex": 14,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 11,
+                    "channelIndex": 14
+                },
+                {
+                    "animation": "slinky",
+                    "color": "darkblue",
+                    "colorIndex": 27,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 12,
+                    "channelIndex": 14
+                },
+                {
+                    "animation": "bounce",
+                    "color": "red",
+                    "colorIndex": 6,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 13,
+                    "channelIndex": 14
+                },
+                {
+                    "animation": "edges_in",
+                    "color": "darkgreen",
+                    "colorIndex": 19,
+                    "duration": 14,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 14,
+                    "channelIndex": 14
+                },
+                {
+                    "animation": "rainbow",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 15,
+                    "channelIndex": 14
+                },
+                {
+                    "animation": "slinky",
+                    "color": "blue",
+                    "colorIndex": 23,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 16,
+                    "channelIndex": 14
+                },
+                {
+                    "animation": "center_out",
+                    "color": "gold",
+                    "colorIndex": 16,
+                    "duration": 9,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 17,
+                    "channelIndex": 14
+                },
+                {
+                    "animation": "ocean",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 18,
+                    "channelIndex": 14
+                },
+                {
+                    "animation": "stripes_white",
+                    "color": "navy",
+                    "colorIndex": 28,
+                    "duration": 11,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 19,
+                    "channelIndex": 14
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "magenta",
+                    "colorIndex": 10,
+                    "duration": 5,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 20,
+                    "channelIndex": 14
+                }
+            ]
+        },
+        {
+            "channelIndex": 15,
+            "channelName": "Tree2",
+            "mqttName": "tree2",
+            "type": "PixelNode",
+            "animations": [
+                {
+                    "animation": "rainbow",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 25,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 0,
+                    "channelIndex": 15
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "purple",
+                    "colorIndex": 30,
+                    "duration": 11,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 1,
+                    "channelIndex": 15
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "magenta",
+                    "colorIndex": 10,
+                    "duration": 13,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 2,
+                    "channelIndex": 15
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "darkgreen",
+                    "colorIndex": 19,
+                    "duration": 7,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 3,
+                    "channelIndex": 15
+                },
+                {
+                    "animation": "slinky",
+                    "color": "blue",
+                    "colorIndex": 23,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 4,
+                    "channelIndex": 15
+                },
+                {
+                    "animation": "slinky",
+                    "color": "crimson",
+                    "colorIndex": 7,
+                    "duration": 5,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 5,
+                    "channelIndex": 15
+                },
+                {
+                    "animation": "spin_1",
+                    "color": "darkblue",
+                    "colorIndex": 27,
+                    "duration": 14,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 6,
+                    "channelIndex": 15
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "red",
+                    "colorIndex": 6,
+                    "duration": 14,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 7,
+                    "channelIndex": 15
+                },
+                {
+                    "animation": "rainbow_stripes",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 15,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 8,
+                    "channelIndex": 15
+                },
+                {
+                    "animation": "circle",
+                    "color": "darkgreen",
+                    "colorIndex": 19,
+                    "duration": 15,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 9,
+                    "channelIndex": 15
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "magenta",
+                    "colorIndex": 10,
+                    "duration": 5,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 10,
+                    "channelIndex": 15
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "darkorange",
+                    "colorIndex": 14,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 11,
+                    "channelIndex": 15
+                },
+                {
+                    "animation": "slinky",
+                    "color": "darkblue",
+                    "colorIndex": 27,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 12,
+                    "channelIndex": 15
+                },
+                {
+                    "animation": "bounce",
+                    "color": "red",
+                    "colorIndex": 6,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 13,
+                    "channelIndex": 15
+                },
+                {
+                    "animation": "edges_in",
+                    "color": "darkgreen",
+                    "colorIndex": 19,
+                    "duration": 14,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 14,
+                    "channelIndex": 15
+                },
+                {
+                    "animation": "rainbow",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 15,
+                    "channelIndex": 15
+                },
+                {
+                    "animation": "spin_2",
+                    "color": "blue",
+                    "colorIndex": 23,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 16,
+                    "channelIndex": 15
+                },
+                {
+                    "animation": "center_out",
+                    "color": "gold",
+                    "colorIndex": 16,
+                    "duration": 9,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 17,
+                    "channelIndex": 15
+                },
+                {
+                    "animation": "ocean",
+                    "color": "white",
+                    "colorIndex": 1,
+                    "duration": 10,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 18,
+                    "channelIndex": 15
+                },
+                {
+                    "animation": "stripes_white",
+                    "color": "navy",
+                    "colorIndex": 28,
+                    "duration": 11,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 19,
+                    "channelIndex": 15
+                },
+                {
+                    "animation": "solid_color",
+                    "color": "magenta",
+                    "colorIndex": 10,
+                    "duration": 5,
+                    "loopDelay": 10,
+                    "holdTime": 50,
+                    "repeatable": true,
+                    "nodeIndex": 20,
+                    "channelIndex": 15
+                }
+            ]
+        },
+        {
+            "channelIndex": 16,
+            "channelName": "MarthaMay",
+            "mqttName": "martha_may",
+            "type": "OnOffNode",
+            "animations": [
+                {
+                    "animation": "on",
+                    "duration": 233,
+                    "nodeIndex": 0,
+                    "channelIndex": 16
+                }
+            ]
+        },
+        {
+            "channelIndex": 17,
+            "channelName": "Shelly1",
+            "mqttName": "shelly1minig3-dcda0ce69534",
+            "type": "ShellyNode",
+            "animations": [
+                {
+                    "animation": "on",
+                    "duration": 233,
+                    "nodeIndex": 0,
+                    "channelIndex": 17
+                }
+            ]
+        },
+        {
+            "channelIndex": 18,
+            "channelName": "Shelly 2",
+            "mqttName": "shelly1minig3-cc8da244998c",
+            "type": "ShellyNode",
+            "animations": [
+                {
+                    "animation": "on",
+                    "duration": 233,
+                    "nodeIndex": 0,
+                    "channelIndex": 18
+                }
+            ]
+        },
+        {
+            "channelIndex": 19,
+            "channelName": "Shelly 3",
+            "mqttName": "shelly1minig3-cc8da2457068",
+            "type": "ShellyNode",
+            "animations": [
+                {
+                    "animation": "on",
+                    "duration": 233,
+                    "nodeIndex": 0,
+                    "channelIndex": 19
+                }
+            ]
+        },
+        {
+            "channelIndex": 20,
+            "channelName": "Maxbags",
+            "mqttName": "movinmax",
+            "type": "MovinMax",
+            "animations": [
+                {
+                    "animation": "on",
+                    "duration": 233,
+                    "nodeIndex": 0,
+                    "channelIndex": 20
+                }
+            ]
+        }
+    ]
+}

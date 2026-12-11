@@ -26,25 +26,23 @@ float delay_multiplier = 1.06;  // Used to add a delay as strip fills up.
     make a large difference so try small increments.
 */
 
-// Time (ms) between calls to currentAnimation() inside loop(). Increase or
-// decrease to change the time alternating between "Drop" and "In" being lit
+// Time (ms) between calls to currentAnimation() inside loop().
 uint16_t loopDelay = 10;
 
 // Time to show all the pixels "filled" before resetting and starting over
 uint16_t holdDelay = 2000;
 
-char *hostname =
-  "martha_may";      // The hostname of this device -- eg. thishost.local
-String topics[] = {  // Create an array of topics to subscribe to
-  "all",             // add as many topics as necessary
-  "onoffnodes", "martha_may"
-};
+char* hostname =
+    "martha_may";          // The hostname of this device -- eg. thishost.local
+String topics[] = {        // Create an array of topics to subscribe to
+                   "all",  // add as many topics as necessary
+                   "onoffnodes", "martha_may"};
 
-char *brokerHostname = "192.168.0.100";
+char* brokerHostname = "northpole.local";
 
-char *ssid = "NETWORK_NAME";
-char *password = "PASSWORD";
-char *ota_password = "PASSWORD";  // password for OTA updates
+char* ssid = "NETWORK_NAME";
+char* password = "PASSWORD";
+char* ota_password = "PASSWORD";  // password for OTA updates
 
 // UTC offset, -5 is EST
 int utcOffsetInHours = -5;

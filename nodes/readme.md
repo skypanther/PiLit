@@ -165,7 +165,7 @@ Where:
 (Where 192.168.1.10 is the mosquitto broker/server, `publisher` is the MQTT name of the station publishing the command, and `spotlight1` is the topic name.)
 
 ```
-mosquitto_pub -h 192.168.1.10 -i publisher -t spotlight -m 'on'
+mosquitto_pub -h 192.168.1.10 -i publisher -t spotlight1 -m 'on'
 ```
 
 ## multi_relay

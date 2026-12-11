@@ -17,6 +17,17 @@ String topics[] = {
   "relay8"
 };
 
+Max and falling bags:
+==================================
+char *hostname =
+    "movinmax";
+String topics[] = {
+    "all",
+    "movinmax"
+};
+
+Note: 1 is always on (chimney), 2,3,4 go in sequence
+
 
 Spiral tree (pixel node)
 ==================================
@@ -32,6 +43,23 @@ String topics[] = {
   "spirals",
   "spiral1"
 };
+
+Spiral tree 2 (pixel node)
+
+#define LED_TYPE WS2812B
+#define DATA_PIN 5
+#define NUM_LEDS 132
+#define COLOR_ORDER RGB
+#define BRIGHTNESS 150
+
+char *hostname = "spiral2";  // The hostname of this device
+String topics[] = {          // Create an array of topics to subscribe to
+  "all",                     // add as many topics as necessary
+  "spiral2",
+  "spirals"
+};
+
+
 
 Arches
 ==================================

@@ -66,22 +66,23 @@ struct NetworkData {
 
 void turn_off() {
   log("turning off...");
+  isAnimating = false;
+  count = 0;
   saveCurrentAnimation(turn_off_signal);
   for (int i = 0; i < NUM_LEDS; i++) {
     leds[i] = CRGB::Black;
   }
   FastLED.show();
-
-  // FastLED.showColor(CRGB::Black);
-  FastLED.delay(500);
 }
 void turn_on() {
   log("turning on...");
+  isAnimating = true;
   saveCurrentAnimation(turn_on_signal);
   animate();
 }
 
 void animate() {
+  if (!isAnimating) return;
   saveCurrentAnimation(animate_signal);
   /*
   Martha May Whovier animation:
@@ -91,32 +92,32 @@ void animate() {
   // Draw the moving pixels.
   for (int i = 0; i < (NUM_LEDS - count); i++) {
     leds[i] = CRGB::White;
-    ;
     FastLED.show();
     delay(fill_delay);  // Slow things down just a bit.
     leds[i] = CRGB::Black;
-    // FastLED.show();
+    if (!isAnimating) return;
   }
+
+  if (!isAnimating) return;
 
   // Add the new filled pixels.
   leds[NUM_LEDS - 1 - count] = CRGB::White;
-  ;
   FastLED.show();
   count++;
 
   // Delay the filling effect to slow near end.
   delta = (pow(delay_base, count) * delay_multiplier);  // Delta increases as strip fills up.
   delay(delta);                                         // Delay can increase as strip fills up.
-  // Uncomment to help visualize the increasing delay.
-  // Serial.print("  count:"); Serial.print(count); Serial.print("    delta: ");
-  // Serial.println(delta);
+
+  if (!isAnimating) return;
 
   // Clear the strip when full.
   if (count == NUM_LEDS) {
     log("-------- Reset! --------");
     delay(holdDelay);  // Hold filled strip for a moment.
+    if (!isAnimating) return;
     FastLED.clear();
-    FastLED.showColor(CRGB::Black);
+    FastLED.show();
     count = 0;  // Reset count.
     delay(holdDelay);
   }
@@ -147,14 +148,17 @@ void handleMqttMessage(char *topic, byte *payload, unsigned int length) {
   log("message: ", false);
   log(message);
   if (strcmp(message, (char *)"off") == 0) {
+    isAnimating = false;
     saveCurrentAnimation(turn_off_signal);
     return;
   }
   if (strcmp(message, (char *)"on") == 0) {
+    isAnimating = true;
     saveCurrentAnimation(turn_on_signal);
     return;
   }
   if (strcmp(message, (char *)"animate") == 0) {
+    isAnimating = true;
     saveCurrentAnimation(turn_on_signal);
     return;
   }

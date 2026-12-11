@@ -7,27 +7,25 @@
 #define DATA_PIN 5
 // #define CLOCK_PIN 4  // uncomment if using LEDs with a clock line, such as
 // APA102C
-#define NUM_LEDS 268
+#define NUM_LEDS 132
 #define COLOR_ORDER RGB
-#define BRIGHTNESS 150
+#define BRIGHTNESS 180
 
 // #define MAX_MILLIAMPS 5000  // 5 amps, uncomment if you want to set a max
 // current draw
 
 // CHANGE THESE TO MATCH YOUR NETWORK
-char *hostname = "spiral1";  // The hostname of this device
+char* hostname = "spiral2";  // The hostname of this device
 String topics[] = {          // Create an array of topics to subscribe to
-  "all",                     // add as many topics as necessary
-  "spiral1",
-  "spirals"
-};
+                   "all",    // add as many topics as necessary
+                   "spiral2", "spirals"};
 
 // HOSTNAME OR IP ADDRESS OF YOUR MQTT BROKER (SERVER)
-char *brokerHostname = "northpole.local";
+char* brokerHostname = "northpole.local";
 
-char *ssid = "NETWORK_NAME";
-char *password = "PASSWORD";
-char *ota_password = "PASSWORD";  // password for OTA updates
+char* ssid = "NETWORK_NAME";
+char* password = "PASSWORD";
+char* ota_password = "PASSWORD";  // password for OTA updates
 
 int utcOffsetInHours = -5;  // EST
 
