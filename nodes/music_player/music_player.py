@@ -45,15 +45,20 @@ def _validate_file_type(abs_path: str) -> Tuple[bool, str]:
     return False, "File type doesn't match its contents"
 
 
-def load_clip(file_name: str, start_sec: int = 0, end_sec: int = 0) -> AudioSegment:
+def load_clip(file_name: str, start_ms: int = 0, stop_ms: int = 0) -> AudioSegment:
+    """
+    Load the part of a clip between start_ms and stop_ms, both measured from the
+    start of the file. A stop_ms of 0 means play to the end.
+    """
     abs_path = _get_abs_path(file_name=file_name)
     valid, msg = _validate_file_type(abs_path=abs_path)
     if not valid:
         raise PiLitInvalidFileType(msg)
     extension = abs_path.split(".")[-1]
-    params = {"start_second": start_sec}
-    if end_sec > 0:
-        params["duration"] = abs(end_sec - start_sec)
+    # pydub works in seconds
+    params = {"start_second": start_ms / 1000}
+    if stop_ms > 0:
+        params["duration"] = abs(stop_ms - start_ms) / 1000
 
     return AudioSegment.from_file(abs_path, format=extension, **params)
 
@@ -62,13 +67,13 @@ def extract_message_parts(msg) -> Tuple[str, int, int]:
     payload = str(msg.payload.decode("utf-8"))
     parts = payload.split(":")
     file_name = parts[0]
-    start_sec = 0
+    start_ms = 0
     stop_ms = 0
     if len(parts) >= 2:
         try:
-            start_sec = int(parts[1])
+            start_ms = int(parts[1])
         except ValueError:
-            # can't cast to int, leave start_sec=0
+            # can't cast to int, leave start_ms=0
             pass
     if len(parts) >= 3:
         try:
@@ -76,7 +81,7 @@ def extract_message_parts(msg) -> Tuple[str, int, int]:
         except ValueError:
             # can't cast to int, leave stop_ms=0
             pass
-    return file_name, start_sec, stop_ms
+    return file_name, start_ms, stop_ms
 
 
 def on_connect(client, userdata, flags, rc):
@@ -96,7 +101,7 @@ def on_message(client, userdata, message):
     """
     MQTT callback function, called when this node receives a message
 
-    The message should be in form:  clip_name, start_ms, stop_ms
+    The message should be in form:  clip_name:start_ms:stop_ms
     """
     global current_clip_parts, current_clip, playback
     received_clip = extract_message_parts(message)
