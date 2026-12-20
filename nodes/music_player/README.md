@@ -43,10 +43,10 @@ mosquitto_pub -h your_mqtt_broker.local -i publisher -t musicplayer -m 'jetsons.
 
 The sound should play.
 
-The message payload format is: `filename.ext:start_sec:end_sec`
+The message payload format is: `filename.ext:start_ms:stop_ms`
 
 - `filename.ext` is the name of the file, with extension (must be one of wav, mp3, ogg). Required. File must exist in the media folder and be readable by your user.
-- `start_sec` (optional, default=0) is the number of _seconds_ from the start of the file to begin playing (so a value of 1 means skip the first second of the audio)
-- `end_sec` (optional, default=0) is the number of _seconds_ from the end of the file to stop playing (so a value of 1 means stop playing 1 second before the clip would naturally end)
+- `start_ms` (optional, default=0) is the number of _milliseconds_ from the start of the file to begin playing (so a value of 1000 means skip the first second of the audio)
+- `stop_ms` (optional, default=0) is the number of _milliseconds_ from the start of the file to stop playing (so a value of 5000 means stop at the 5-second mark). 0 means play to the end of the file.
 
-**Note** The script will throw an error and quit if you give invalid start_sec or end_sec values. For example, if you have a 3-second audio clip and send a start_sec value of 4, the music player will error out.
+**Note** The script will throw an error and quit if you give invalid start_ms or stop_ms values. For example, if you have a 3-second audio clip and send a start_ms value of 4000, the music player will error out.

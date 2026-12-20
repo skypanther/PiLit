@@ -1,5 +1,7 @@
 # PiLit GUI
 
+**This is the original version. See the `pilitgui2` folder for its replacement.**
+
 This is work-in-progress, and as such will require some web developer skills. PiLit GUI is a React app for generating light show sequences for the PiLit system.
 
 You will need a working React development environment in order to use this app. (This [article](https://www.codecademy.com/articles/react-setup-i) might be as good as any to help you get a React environment set up.)

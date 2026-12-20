@@ -55,7 +55,7 @@ You will need programming, electronics, and electrical skills to implement PiLit
 
 ### Show creation
 
-See the pilitgui folder for information on the show creation tool. While in theory, it should run on any platform, I've tested it only on my Mac.
+See the pilitgui2 folder for information on the show creation tool. (The pilitgui folder contains the original version.) While in theory, it should run on any platform, I've tested it only on my Mac.
 
 ### Running a show
 

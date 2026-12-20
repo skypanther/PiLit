@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+/* Color palettes. Nuxt UI needs every shade, and uses shade 400 in dark mode. */
+@theme static {
+  --color-marigold-50: #fff8e6;
+  --color-marigold-100: #ffedbf;
+  --color-marigold-200: #ffdd8a;
+  --color-marigold-300: #f9bf47;
+  --color-marigold-400: #ee9b00;
+  --color-marigold-500: #df7001;
+  --color-marigold-600: #b85a00;
+  --color-marigold-700: #834200;
+  --color-marigold-800: #663400;
+  --color-marigold-900: #4a2600;
+  --color-marigold-950: #2b1600;
+
+  --color-sand-50: #fdfbf4;
+  --color-sand-100: #faf5e4;
+  --color-sand-200: #f5ecd0;
+  --color-sand-300: #f0e3bb;
+  --color-sand-400: #e9d8a6;
+  --color-sand-500: #d3bd7c;
+  --color-sand-600: #b09a5a;
+  --color-sand-700: #857343;
+  --color-sand-800: #5f5230;
+  --color-sand-900: #3f3720;
+  --color-sand-950: #242012;
+
+  /* Channel rows. See rowClass in constants/nodeTypes.ts */
+  --color-row-darkest: #182437;
+  --color-row-dark: #202d43;
+  --color-row-medium: #2e4059;
+  --color-row-light: #415a77;
+}
+
+.dark {
+  --ui-bg: #0d1b2a;
+  --ui-bg-muted: #182437;
+  --ui-bg-elevated: #202d43;
+  --ui-bg-accented: #2e4059;
+  --ui-border: #2e4059;
+  --ui-border-accented: #415a77;
+}
