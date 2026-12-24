@@ -1,6 +1,6 @@
 # PiLit GUI v2
 
-A web app for creating light show sequences for the PiLit system. It saves show files that `pilit_player` can run. Built with Vue 3, Nuxt UI, Pinia and Vite, it replaces the original React app in the `pilitgui` folder.
+A web app for creating light show sequences for the PiLit system. It saves show files that `pilit_player` can run. Built with Vue 3, Nuxt UI, Pinia and Vite.
 
 ## Running the app
 
@@ -13,14 +13,12 @@ npm run dev
 
 Then open `http://localhost:1234`.
 
-The app always uses port 1234, the same as the original. Browsers keep saved data separately for each port, so this lets the new app open a show that you made in the original. Stop the original app first, because they can't both use the port.
-
-| Command | Purpose |
-|---|---|
-| `npm run dev` | Run the app for development |
-| `npm test` | Run the unit tests |
-| `npm run type-check` | Check the TypeScript types |
-| `npm run build` | Create a production build in `dist`, which must be run from a web server |
+| Command              | Purpose                                                                  |
+| -------------------- | ------------------------------------------------------------------------ |
+| `npm run dev`        | Run the app for development                                              |
+| `npm test`           | Run the unit tests                                                       |
+| `npm run type-check` | Check the TypeScript types                                               |
+| `npm run build`      | Create a production build in `dist`, which must be run from a web server |
 
 ## Creating a show
 
@@ -51,13 +49,13 @@ You might also need to update `make_animation_command()` in `pilit_player.py`. A
 
 ## How the code is organized
 
-| Folder in `src` | Contents |
-|---|---|
-| `pages` | The show editor page |
-| `components` | The parts of the editor, and its dialogs |
-| `shared/ui` | General-purpose components |
-| `stores` | The show being edited, and every change that can be made to it |
-| `composables` | Saving, importing and exporting |
-| `constants` | Node types, animations, colors and audio clips |
-| `types` | The structure of a show file |
-| `utils` | Small helper functions |
+| Folder in `src` | Contents                                                       |
+| --------------- | -------------------------------------------------------------- |
+| `pages`         | The show editor page                                           |
+| `components`    | The parts of the editor, and its dialogs                       |
+| `shared/ui`     | General-purpose components                                     |
+| `stores`        | The show being edited, and every change that can be made to it |
+| `composables`   | Saving, importing and exporting                                |
+| `constants`     | Node types, animations, colors and audio clips                 |
+| `types`         | The structure of a show file                                   |
+| `utils`         | Small helper functions                                         |
