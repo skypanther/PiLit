@@ -19,7 +19,7 @@ import json
 import os
 import paho.mqtt.publish as publish
 import sys
-from datetime import datetime, timedelta
+from datetime import datetime, time
 from time import sleep
 
 # import config
@@ -144,21 +144,21 @@ def get_show_times(show_file):
     )
 
 
-def get_show_times_for_today(start_time, stop_time):
-    st = datetime.today().replace(
-        hour=start_time[0], minute=start_time[1], second=0, microsecond=0
-    )
-    if stop_time[0] <= 12:
-        # we're stopping after midnight
-        tomorrow = datetime.today() + timedelta(days=1)
-        et = tomorrow.replace(
-            hour=stop_time[0], minute=stop_time[1], second=59, microsecond=999999
-        )
-    else:
-        et = datetime.today().replace(
-            hour=stop_time[0], minute=stop_time[1], second=59, microsecond=999999
-        )
-    return st, et
+def is_show_running(now, start_time, stop_time):
+    """Return True if `now` falls within the show window.
+
+    start_time and stop_time are (hour, minute) tuples. The stop minute is inclusive.
+    If the stop time is earlier than the start time, the show runs past midnight
+    (e.g. 17:00 to 00:30).
+    """
+    start = time(start_time[0], start_time[1])
+    stop = time(stop_time[0], stop_time[1], 59, 999999)
+    now_time = now.time()
+    if start <= stop:
+        # Same-day show, e.g. 17:00 to 22:00
+        return start <= now_time <= stop
+    # Show crosses midnight: running if we're after the start OR before the stop
+    return now_time >= start or now_time <= stop
 
 
 def send_command(topic, payload, sum_of_durations, this_duration):
@@ -202,11 +202,7 @@ def run_show(show):
     show_started = False
     global times_shutoff_cmd_sent
     while True:
-        current_time = datetime.now()
-        show_start_time, show_stop_time = get_show_times_for_today(
-            show["start_time"], show["end_time"]
-        )
-        if current_time > show_start_time and current_time < show_stop_time:
+        if is_show_running(datetime.now(), show["start_time"], show["end_time"]):
             times_shutoff_cmd_sent = 0
             duration_counter += show_loop_interval
             if not show_started:
